@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Block Master</string>
+    <string name="title_block">BLOCK</string>
+    <string name="title_master">MASTER</string>
+    <string name="subtitle_tagline">10×10 Block Puzzle</string>
+
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_lines">LINES</string>
+    <string name="label_combo">COMBO</string>
+    <string name="label_new_best">NEW BEST!</string>
+    <string name="label_best_combo">MAX COMBO</string>
+    <string name="label_all_clear">PERFECT CLEAR!</string>
+    <string name="label_combo_banner">COMBO ×%1$d</string>
+    <string name="label_double_line">DOUBLE!</string>
+    <string name="label_triple_line">TRIPLE!</string>
+    <string name="label_quad_line">QUAD!</string>
+    <string name="label_mega_line">MEGA CLEAR!</string>
+
+    <string name="action_play">PLAY</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="action_home">HOME</string>
+    <string name="action_new_game">NEW GAME</string>
+
+    <string name="title_paused">PAUSED</string>
+    <string name="title_game_over">GAME OVER</string>
+    <string name="subtitle_no_moves">No more moves left</string>
+    <string name="setting_sound">Sound Effects</string>
+    <string name="setting_haptics">Haptics</string>
+    <string name="hint_drag_blocks">Drag blocks onto the grid</string>
+    <string name="hint_stats_summary">Total Lines: %1$d</string>
+
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_restart">Restart game</string>
+    <string name="cd_sound_on">Sound on, tap to mute</string>
+    <string name="cd_sound_off">Sound muted, tap to unmute</string>
+    <string name="cd_haptics_on">Haptics on</string>
+    <string name="cd_haptics_off">Haptics off</string>
+    <string name="cd_trophy">Best score trophy</string>
+    <string name="cd_block_piece">Draggable block shape</string>
+    <string name="cd_game_board">10 by 10 block puzzle board</string>
+    <string name="cd_background_art">Ambient cosmic puzzle background</string>
+    <string name="cd_logo_icon">Block Master cube emblem</string>
+</resources>
